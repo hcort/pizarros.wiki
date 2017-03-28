@@ -9,5 +9,6 @@ I´m using a Mongo database, via [PyMongo](https://api.mongodb.com/python/curren
 * mp3_filename: the name I´m gonna use to store the mp3 file on my disk
 * podcast_title: the title of the podcast, for example "Melodías Pizarras"
 * podcast_code: the podcast identifier
+
 Note that podcast_title and podcast_code hold the same value for all the programs of a particular podcast.
 
