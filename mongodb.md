@@ -1,0 +1,13 @@
+# Mongo DB
+
+See [pizarros.podcast.db.mongo.py](../blob/master/podcast/db/mongo.py)
+
+I´m using a Mongo database, via [PyMongo](https://api.mongodb.com/python/current/) to store each of the entries scraped from the podcast index. These entries are defined in [pizarros.podcast.db.dbcommons.py](../blob/master/podcast/db/dbcommons.py) and each one contains:
+* mp3_link: the URL to the mp3 file
+* entry_date: date of broadcasting
+* entry_title: the title of this particular program
+* mp3_filename: the name I´m gonna use to store the mp3 file on my disk
+* podcast_title: the title of the podcast, for example "Melodías Pizarras"
+* podcast_code: the podcast identifier
+Note that podcast_title and podcast_code hold the same value for all the programs of a particular podcast.
+
