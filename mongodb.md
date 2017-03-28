@@ -16,7 +16,7 @@ As I´m using a custom PodcastEntry class to store my data I´ll need two method
 
 Another tricky part is specifying the proper JSON path when I want to do searches on some of the PodcastEntry fields
 
-`    def get_entries(self, podcast_code: str):
+    `def get_entries(self, podcast_code: str):
         # important: specify the full json path to the field i want
         return self.collection.find({"PodcastEntry.podcast_code": podcast_code}).sort( "PodcastEntry.entry_date", pymongo.ASCENDING )`
 
