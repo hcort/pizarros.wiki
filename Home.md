@@ -1,6 +1,6 @@
 # Download tool for the Radio3 podcasts
 This tool starts crawling the podcast webpage, scraping all the links to the mp3 files and stores them in a MongoDB database.
-* [ID3 tags](/ID3-Tags)
+* [ID3 tags](../ID3-Tags)
 
 # To do
 * Duplicate control in MongoDB
