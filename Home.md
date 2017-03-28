@@ -6,6 +6,7 @@ This tool starts crawling the podcast webpage, scraping all the links to the mp3
 
 # To do
 * Duplicate control in MongoDB
+* [Binary Encoding](http://api.mongodb.com/python/current/examples/custom_type.html) for MongoDB
 * Multithreaded download
 * Better exception handling
 * Update function: remember the last time the program crawled a podcast and only try to scrape the links until that date
