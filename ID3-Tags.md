@@ -1,6 +1,6 @@
 # Writing ID3 tags
 
-See pizarros.podcast.downloader.taghelper.py
+See [a](../blob/master/podcast/downloader/taghelper.py)
 
 First, I tried to write some simple metadata to each mp3 file:
 * Title of each podcast entry
